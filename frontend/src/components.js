@@ -176,8 +176,8 @@ export const Header = () => {
               </div>
             </button>
             <div className="text-2xl font-bold">
-              <span className="text-white">GSM</span>
-              <span className="text-red-500">arena</span>
+              <span className="text-white">GADGET</span>
+              <span className="text-red-500">GEEK</span>
             </div>
           </div>
 
