@@ -177,7 +177,7 @@ export const Header = () => {
             </button>
             <div className="text-2xl font-bold">
               <span className="text-white">GADGET</span>
-              <span className="text-red-500">GEEK</span>
+              <span style={{color: '#0077b6'}}>GEEK</span>
             </div>
           </div>
 
